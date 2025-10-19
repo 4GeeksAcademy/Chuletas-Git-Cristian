@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chuletas para Git - Cristian</title>
+</head>
+
+<body>
+    <h1>Chuletas para Git</h1>
+    <p>Este folio es para usar como chuletas si no te acuerdas de algún comando de Git, o por si quieres recordar el
+        procedimiento de como usarlos.</p>
+    <hr>
+    <h2>¿Qué es Git?</h2>
+    <p>Una pregunta sencilla para lo que muchos no saben que es exactamente, y que muchos confunden con GitHub.</p>
+    <p><strong>Git</strong> es una <strong>herramienta de control de versiones</strong> que permite gestionar y
+        registrar los cambios en los códigos de un proyecto, haciendo que el trabajo en equipo y el seguir las
+        modificaciones en el proyecto sea algo más fácil</p>
+    <hr>
+    <h2>Comandos básicos de Git</h2>
+    <ul>
+        <li> <strong>git init</strong>: Inicializa un nuevo repositorio Git en el directorio actual. </li>
+        <li> <strong>git clone [url]</strong>: Clona un repositorio remoto a tu equipo. </li>
+        <li> <strong>git status</strong>: Muestra el estado de los archivos en el repositorio. </li>
+        <li> <strong>git add [archivo]</strong>: Añade un archivo específico al área de preparación (staging area).
+        </li>
+        <li> <strong>git commit -m "mensaje"</strong>: Crea un commit con los cambios añadidos y un mensaje describiendo
+            los cambios, siendo este mensaje lo más corto y claro posible. </li>
+        <li> <strong>git log</strong>: Muestra el historial de commits en el repositorio. </li>
+        <li> <strong>git branch</strong>: Muestra la lista de ramas que existen en el repositorio. </li>
+        <li> <strong>git checkout -b [nombre-rama]</strong>: Crea una nueva rama en el repositorio. </li>
+        <li> <strong>git checkout [nombre-rama]</strong>: Cambia a la rama especificada. </li>
+        <li> <strong>git push</strong>: Envía los commits y cambios en el código al repositorio. </li>
+        <li> <strong>git pull</strong>: Trae y combina los cambios del repositorio y rama al código local. </li>
+    </ul>
+    <hr>
+    <h2>Como proceder</h2>
+    <p>Es importante saber como usar estos comandos de forma efectiva y para evitar conflictos a la hora de subir
+        nuestro codigo.</p>
+    <h3>En caso de empezar un proyecto desde cero:</h3>
+    <ol>
+        <li>Crear la rama de desarrollo llamada <strong>Develop</strong>.</li>
+        <li>A continuación, a raíz de esta rama crear las diferentes sub-ramas hijas de esta misma para empezar el
+            desarrollo.</li>
+        <li>Al crear la rama usar <strong>[git push origin "rama"]</strong> para que aparezca en el repositorio y se
+            tenga en cuenta su existencia.</li>
+        <li>Haremos un <strong>[git branch]</strong> para asegurarnos que esta la rama y estamos en la que queremos.
+        </li>
+        <li>Hacer los cambios y crear el código que nos interese.</li>
+        <li>Realizar <strong>[git pull origin develop]</strong> para traer los cambios que hayan realizado tus
+            compañeros y que asi se fusiones con tu código, evitando conflictos de código.</li>
+        <li>Una vez vemos que no hay conflictos, y en caso de que haya arreglarlos, se realizaría un <strong>[git add
+                .]</strong></li>
+        <li>Siendo añadidos los archuvos que querrámos le ponemos un commit descriptivo usando <strong>[git commit -m
+                "Mensaje"]</strong>.</li>
+        <li>Y como ultimo haremos un <strong>[git push origin develop]</strong> para subir los cambios a la rama
+            <strong>Develop</strong>.</li>
+        <li>Como último sería hacer un <strong>Pull Request</strong> en GitHub para que el Senior/Persona encargada de
+            supervisar el proyecto de el visto bueno y acepte los cambios.</li>
+    </ol>
+    <h3>En caso de estar en medio de un proyecto</h3>
+    <p>En este caso sería muy parecido el procedimiento, lo que cambiariamos es que no haría falta crear una rama,
+        teniendo en cuenta que ya la has creado al principio o antes de este punto del proyecto.</p>
+    <p>Sería hacer desde el <strong>Punto nº5</strong> hasta el final, algo así:</p>
+    <ol>
+        <li>Hacer los cambios y crear el código que nos interese.</li>
+        <li>Realizar <strong>[git pull origin develop]</strong> para traer los cambios que hayan realizado tus
+            compañeros y que asi se fusiones con tu código, evitando conflictos de código.</li>
+        <li>Una vez vemos que no hay conflictos, y en caso de que haya arreglarlos, se realizaría un <strong>[git add
+                .]</strong></li>
+        <li>Siendo añadidos los archuvos que querrámos le ponemos un commit descriptivo usando <strong>[git commit -m
+                "Mensaje"]</strong>.</li>
+        <li>Y como ultimo haremos un <strong>[git push origin develop]</strong> para subir los cambios a la rama
+            <strong>Develop</strong>.</li>
+        <li>Como último sería hacer un <strong>Pull Request</strong> en GitHub para que el Senior/Persona encargada de
+            supervisar el proyecto de el visto bueno y acepte los cambios.</li>
+    </ol>
+</body>
+
+</html>
